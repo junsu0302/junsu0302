@@ -24,6 +24,7 @@
 
 | 프로젝트 명 | 기간 | 설명 | 주요 기술 | 형태 |
 | -------- | --- | --- | ------- | --- |
+| AssetMind v1 | 2026.02 ~ 2026.10 | 거시경제 데이터를 기반 파생 데이터셋을 통한 코스피 가격 예측 및 XAI 데이터를 통한 가격 보정 | XGBoost, RandomForest, CatBosot, DCN SHAP | 팀 프로젝트 |
 | FinSight | 2025.03 ~ 2025.10 | KOSPI200 주식들을 대상으로 섹터 군집화, 시장 국면 분류, 가격 예측, XAI 분석 수행 | UMAP, HDBSCAN, AutoEncoder, HMM, XGBoost, Randomforest, LSTM, Ridge, SHAP | 개인 프로젝트 |
 | BoardLite | 2024.02 ~ 2024.04 | 사용자와 운영자의 기능이 나뉜 게시판 서비스 | Spring boot, Spring Security, JPA, PostgreSQL | 개인 프로젝트 |
 | MyCard | 2023.12 ~ 2024.01 | 개인 거래 내역 기반의 개인 맞춤형 카드 추천 서비스 | Next.js, TypeScript, Redux, Tailwind | 개인 프로젝트 |
